@@ -59,6 +59,26 @@ On Linux, Ghostty uses its default font with the shared config. If you have
 CaskaydiaMono installed there too, you can set `font-family` in your local
 Ghostty config.
 
+## T3 Code theme
+
+`.config/t3code/nord.json` is a dark [Nord](https://www.nordtheme.com/) theme
+for T3 Code. It includes the desktop and web palette, terminal colors, and
+small CSS adjustments for chat text, the active thread, and composer focus.
+
+With the T3 CLI installed, run this from the repository root on the machine
+that hosts the environment.
+
+```sh
+t3 theme set "$PWD/.config/t3code/nord.json"
+t3 theme show
+```
+
+This publishes a copy under `~/.t3/userdata/themes/` by default and switches
+the local desktop app and web clients to Nord once. Repeat after editing the
+file or pulling updates. To remove the environment default, run
+`t3 theme clear`. Clients keep their current theme until you choose another
+in Settings → Appearance.
+
 ## Clash Verge Rev theme
 
 `.config/clash-verge/theme.yaml` contains the saved Nord color settings and
